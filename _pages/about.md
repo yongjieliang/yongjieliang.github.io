@@ -29,6 +29,7 @@ Publications
 ======
 The following publications are listed in order of their publication date. A # symbol indicates the first author, and a * denotes the corresponding author. You can also find my articles on <a href="https://orcid.org/0009-0001-1059-088X"> ORCID</a> or <a href="https://www.webofscience.com/wos/author/record/NAX-7893-2025">WOS</a>.
 
+* Qinggeng Jin#, Jinzhao Wu, Wujie Hu\*, **Yongjie Liang\***. <a href="https://doi.org/10.3390/electronics15245813"> DWASim: Dynamic Weight Adjustment Similarity Method Between Interactive Entities and Their Connectivity</a>[J]. Electronics, 2026.
 * 韦金妙#, 黄月君, **梁永杰**, 曹俊月\*, 陈庆锋\*. <a href="https://doi.org/10.16190/j.cnki.45-1211/r.2026.05.012"> 1990—2023年中国肝癌病因谱变迁及非酒精性脂肪性肝炎相关肝癌负担的性别差异与趋势</a>[J]. 广西医科大学学报, 2026.
 * Jiaying Fan#, **Yongjie Liang#**, Junyue Cao#, Peiyuan Wang, Bizhong Wei*, Yuexiang Li. <a href="https://doi.org/10.1007/978-3-032-38085-2_24"> HEDS-Net: A Hybrid State-Space Architecture with Axial Bridge and Progressive Weighting for Medical Image Segmentation</a>[C]. International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI), 2026.
 * Zijian Xie#, **Yongjie Liang#**, Yawen Huang, Xian Wu, Bizhong Wei, Yuexiang Li*. <a href="https://doi.org/10.1007/978-3-032-38470-6_10"> Det-Y: A Multi-center Dataset and Benchmark for Efficient Detection of Mycobacterium Tuberculosis in Sputum Smears</a>[C]. International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI), 2026.
